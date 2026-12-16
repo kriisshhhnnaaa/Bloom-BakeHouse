@@ -1,37 +1,35 @@
-![Bloom Bakehouse — editorial cover](docs/portfolio/cover.svg)
+![Bloom Bakehouse portfolio banner](docs/portfolio/banner.svg)
 
 # Bloom Bakehouse
 
-**A boutique dessert catalogue.**
+**Small rituals. Sweet moments.**
 
-## Product overview
-A digital storefront for a home-based bakery, designed to make browsing desserts and preparing an Instagram order feel like one continuous experience.
+`Next.js / Tailwind / GSAP` · `Recovery documentation`
 
-## Catalogue
-| Collection | Products |
-|---|---|
-| Cheesecake slices | Blueberry Bliss, Oreo Crumble, Dream Chocolate |
-| Cake cups | Chocolate Heaven, Dreamy Vanilla, Mango |
-| Cake bowls | Chocolate Truffle, Choco-Oreo, Nutella Overload |
-| Cake bites | Chocolate Dream, Oreo Crumble, Paan Delight |
-| Cupcakes | Choco Bliss, Vanilla Dream, Red Velvet |
-| Desserts | Choco Mousse, Oreo Mousse |
-
-## Ordering journey
-Visitors browse the menu, select quantities, review their cart and generate a downloadable order summary. The intended handoff opens Instagram so the customer can attach the summary to a message. This is not an integrated payment or automatic order-confirmation system.
-
-## Proposed architecture
-Next.js, TypeScript and Tailwind CSS form the storefront foundation. GSAP and ScrollTrigger support editorial transitions. Product data should be separated from presentation, with cart calculations centralized and order-image generation isolated from navigation.
-
-## Visual direction
-Warm cream surfaces, cocoa typography, close-up dessert photography and generous whitespace. A cinematic scroll experience was also explored, with optional 3D chapters and a simpler mobile/reduced-motion alternative.
-
-## Quality checklist
-Verify category switching, quantities, totals, order-image legibility, image loading, mobile layout and keyboard access. Test the Instagram handoff without implying a message was sent automatically.
+Dessert catalogue and Instagram ordering — project by Chaital Srivastava (Krishna).
 
 ## Recovery status
-Original application source and photography are unavailable in this repository. The catalogue and interaction design are recovered specifications. No new production build or checkout test has been performed.
+Original implementation unavailable. This repository begins with recovered project documentation; it is not the original source code.
 
----
+## Technology
+Next.js, TypeScript, Tailwind CSS, GSAP
 
-Project by Chaital Srivastava. Cover is editorial concept artwork, not an application screenshot.
+## Scope and next steps
+Catalogue, cart, downloadable order summary and Instagram handoff. No payment processing. Rebuild product data and test checkout; 3D enhancements are optional.
+
+## Verification
+No new production build or end-to-end test has been completed during recovery.
+
+## Visual identity
+
+Warm cream, cocoa and rose accents, elegant serif typography and dessert-inspired rounded forms.
+
+![Conceptual workflow](docs/portfolio/workflow.svg)
+
+![Proposed color palette](docs/portfolio/palette.svg)
+
+See [art direction](docs/portfolio/ART-DIRECTION.md) for the visual rationale. These vector illustrations are concept artwork, not screenshots or evidence of implemented features.
+
+## Portfolio notes
+
+This repository is part of Chaital Srivastava's project portfolio. Existing implementation details above are retained; no new application build or functional test was performed as part of this documentation update.
