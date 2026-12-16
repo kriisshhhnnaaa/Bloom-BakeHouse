@@ -115,3 +115,7 @@ This repository preserves the recovered design and engineering requirements. It 
 ---
 
 Project by Chaital Srivastava.
+
+## Reconstructed reference code
+
+[`reference/catalogue.ts`](reference/catalogue.ts) is a newly reconstructed, standalone typescript example illustrating one part of the proposed architecture. It is not recovered original source or a complete application. It has not been independently tested.
